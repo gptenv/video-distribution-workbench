@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-distribution-workbench",
+  "version": "1.0.0",
+  "description": "Review video distribution.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/video-distribution-workbench",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Video Distribution Workbench",
+        "shortDescription": "Review video releases",
+        "longDescription": "Review video distribution manifests and delivery plans.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review this video release manifest.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
