@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/video-distribution-workbench",
+  "title": "Video Distribution Workbench",
+  "description": "Review video distribution manifests and export delivery plans.",
+  "version": "1.0.0",
+  "repository": {"url":"https://github.com/gptenv/video-distribution-workbench","source":"github"},
+  "remotes": [{"type":"streamable-http","url":"https://video-distribution-workbench.pages.dev/mcp"}]
+}
